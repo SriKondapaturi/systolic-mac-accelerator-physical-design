@@ -1,0 +1,698 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nworst 10
+        -max_paths 10
+Design : tiny_nn_layer
+Version: S-2021.06-SP5-1
+Date   : Thu Dec  4 06:51:13 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: fast   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: bias_bus[0]
+              (input port clocked by clk)
+  Endpoint: ROW[0].COL[0].c_val_reg_reg[23]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  tiny_nn_layer      5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.07       0.07 f
+  bias_bus[0] (in)                                        0.00       0.07 f
+  U1_031/CO (FA_X1)                                       0.08       0.15 f
+  U1_1700/CO (FA_X1)                                      0.06       0.21 f
+  U1_2700/CO (FA_X1)                                      0.06       0.27 f
+  U1_3215/CO (FA_X1)                                      0.06       0.33 f
+  U1_4127/CO (FA_X1)                                      0.06       0.39 f
+  U1_5127/CO (FA_X1)                                      0.06       0.45 f
+  U1_6127/CO (FA_X1)                                      0.06       0.51 f
+  U1_7127/CO (FA_X1)                                      0.06       0.57 f
+  U1_8127/CO (FA_X1)                                      0.06       0.63 f
+  U1_9127/CO (FA_X1)                                      0.06       0.69 f
+  U1_10127/CO (FA_X1)                                     0.06       0.75 f
+  U1_11166/CO (FA_X1)                                     0.06       0.81 f
+  U1_12142/CO (FA_X1)                                     0.06       0.87 f
+  U1_13130/CO (FA_X1)                                     0.06       0.93 f
+  U1_14127/CO (FA_X1)                                     0.06       0.99 f
+  U1_15127/CO (FA_X1)                                     0.06       1.05 f
+  U1_16127/CO (FA_X1)                                     0.06       1.11 f
+  U1_17127/CO (FA_X1)                                     0.06       1.17 f
+  U1_18127/CO (FA_X1)                                     0.06       1.23 f
+  U1_19127/CO (FA_X1)                                     0.06       1.29 f
+  U1_20127/CO (FA_X1)                                     0.06       1.35 f
+  U1_21166/CO (FA_X1)                                     0.06       1.41 f
+  U1_22142/CO (FA_X1)                                     0.06       1.47 f
+  U1_23130/CO (FA_X1)                                     0.06       1.53 f
+  U1_24127/CO (FA_X1)                                     0.06       1.59 f
+  U1_25127/CO (FA_X1)                                     0.06       1.65 f
+  U1_26127/CO (FA_X1)                                     0.06       1.71 f
+  U1_27127/CO (FA_X1)                                     0.06       1.76 f
+  U1_28127/CO (FA_X1)                                     0.06       1.82 f
+  U1_29127/CO (FA_X1)                                     0.06       1.88 f
+  U1_30127/CO (FA_X1)                                     0.06       1.94 f
+  U2162/Z (XOR2_X1)                                       0.05       1.99 f
+  U18285/ZN (INV_X1)                                      0.03       2.02 r
+  U11431/Z (CLKBUF_X3)                                    0.05       2.07 r
+  U17548/ZN (AND2_X1)                                     0.04       2.10 r
+  ROW[0].COL[0].c_val_reg_reg[23]/D (DFFR_X1)             0.01       2.11 r
+  data arrival time                                                  2.11
+
+  clock clk (rise edge)                                   2.25       2.25
+  clock network delay (ideal)                             0.00       2.25
+  clock uncertainty                                      -0.11       2.14
+  ROW[0].COL[0].c_val_reg_reg[23]/CK (DFFR_X1)            0.00       2.14 r
+  library setup time                                     -0.02       2.11
+  data required time                                                 2.11
+  --------------------------------------------------------------------------
+  data required time                                                 2.11
+  data arrival time                                                 -2.11
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: bias_bus[0]
+              (input port clocked by clk)
+  Endpoint: ROW[0].COL[0].c_val_reg_reg[22]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  tiny_nn_layer      5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.07       0.07 f
+  bias_bus[0] (in)                                        0.00       0.07 f
+  U1_031/CO (FA_X1)                                       0.08       0.15 f
+  U1_1700/CO (FA_X1)                                      0.06       0.21 f
+  U1_2700/CO (FA_X1)                                      0.06       0.27 f
+  U1_3215/CO (FA_X1)                                      0.06       0.33 f
+  U1_4127/CO (FA_X1)                                      0.06       0.39 f
+  U1_5127/CO (FA_X1)                                      0.06       0.45 f
+  U1_6127/CO (FA_X1)                                      0.06       0.51 f
+  U1_7127/CO (FA_X1)                                      0.06       0.57 f
+  U1_8127/CO (FA_X1)                                      0.06       0.63 f
+  U1_9127/CO (FA_X1)                                      0.06       0.69 f
+  U1_10127/CO (FA_X1)                                     0.06       0.75 f
+  U1_11166/CO (FA_X1)                                     0.06       0.81 f
+  U1_12142/CO (FA_X1)                                     0.06       0.87 f
+  U1_13130/CO (FA_X1)                                     0.06       0.93 f
+  U1_14127/CO (FA_X1)                                     0.06       0.99 f
+  U1_15127/CO (FA_X1)                                     0.06       1.05 f
+  U1_16127/CO (FA_X1)                                     0.06       1.11 f
+  U1_17127/CO (FA_X1)                                     0.06       1.17 f
+  U1_18127/CO (FA_X1)                                     0.06       1.23 f
+  U1_19127/CO (FA_X1)                                     0.06       1.29 f
+  U1_20127/CO (FA_X1)                                     0.06       1.35 f
+  U1_21166/CO (FA_X1)                                     0.06       1.41 f
+  U1_22142/CO (FA_X1)                                     0.06       1.47 f
+  U1_23130/CO (FA_X1)                                     0.06       1.53 f
+  U1_24127/CO (FA_X1)                                     0.06       1.59 f
+  U1_25127/CO (FA_X1)                                     0.06       1.65 f
+  U1_26127/CO (FA_X1)                                     0.06       1.71 f
+  U1_27127/CO (FA_X1)                                     0.06       1.76 f
+  U1_28127/CO (FA_X1)                                     0.06       1.82 f
+  U1_29127/CO (FA_X1)                                     0.06       1.88 f
+  U1_30127/CO (FA_X1)                                     0.06       1.94 f
+  U2162/Z (XOR2_X1)                                       0.05       1.99 f
+  U18285/ZN (INV_X1)                                      0.03       2.02 r
+  U11431/Z (CLKBUF_X3)                                    0.05       2.07 r
+  U17547/ZN (AND2_X1)                                     0.04       2.10 r
+  ROW[0].COL[0].c_val_reg_reg[22]/D (DFFR_X1)             0.01       2.11 r
+  data arrival time                                                  2.11
+
+  clock clk (rise edge)                                   2.25       2.25
+  clock network delay (ideal)                             0.00       2.25
+  clock uncertainty                                      -0.11       2.14
+  ROW[0].COL[0].c_val_reg_reg[22]/CK (DFFR_X1)            0.00       2.14 r
+  library setup time                                     -0.02       2.11
+  data required time                                                 2.11
+  --------------------------------------------------------------------------
+  data required time                                                 2.11
+  data arrival time                                                 -2.11
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: bias_bus[0]
+              (input port clocked by clk)
+  Endpoint: ROW[0].COL[0].c_val_reg_reg[21]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  tiny_nn_layer      5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.07       0.07 f
+  bias_bus[0] (in)                                        0.00       0.07 f
+  U1_031/CO (FA_X1)                                       0.08       0.15 f
+  U1_1700/CO (FA_X1)                                      0.06       0.21 f
+  U1_2700/CO (FA_X1)                                      0.06       0.27 f
+  U1_3215/CO (FA_X1)                                      0.06       0.33 f
+  U1_4127/CO (FA_X1)                                      0.06       0.39 f
+  U1_5127/CO (FA_X1)                                      0.06       0.45 f
+  U1_6127/CO (FA_X1)                                      0.06       0.51 f
+  U1_7127/CO (FA_X1)                                      0.06       0.57 f
+  U1_8127/CO (FA_X1)                                      0.06       0.63 f
+  U1_9127/CO (FA_X1)                                      0.06       0.69 f
+  U1_10127/CO (FA_X1)                                     0.06       0.75 f
+  U1_11166/CO (FA_X1)                                     0.06       0.81 f
+  U1_12142/CO (FA_X1)                                     0.06       0.87 f
+  U1_13130/CO (FA_X1)                                     0.06       0.93 f
+  U1_14127/CO (FA_X1)                                     0.06       0.99 f
+  U1_15127/CO (FA_X1)                                     0.06       1.05 f
+  U1_16127/CO (FA_X1)                                     0.06       1.11 f
+  U1_17127/CO (FA_X1)                                     0.06       1.17 f
+  U1_18127/CO (FA_X1)                                     0.06       1.23 f
+  U1_19127/CO (FA_X1)                                     0.06       1.29 f
+  U1_20127/CO (FA_X1)                                     0.06       1.35 f
+  U1_21166/CO (FA_X1)                                     0.06       1.41 f
+  U1_22142/CO (FA_X1)                                     0.06       1.47 f
+  U1_23130/CO (FA_X1)                                     0.06       1.53 f
+  U1_24127/CO (FA_X1)                                     0.06       1.59 f
+  U1_25127/CO (FA_X1)                                     0.06       1.65 f
+  U1_26127/CO (FA_X1)                                     0.06       1.71 f
+  U1_27127/CO (FA_X1)                                     0.06       1.76 f
+  U1_28127/CO (FA_X1)                                     0.06       1.82 f
+  U1_29127/CO (FA_X1)                                     0.06       1.88 f
+  U1_30127/CO (FA_X1)                                     0.06       1.94 f
+  U2162/Z (XOR2_X1)                                       0.05       1.99 f
+  U18285/ZN (INV_X1)                                      0.03       2.02 r
+  U11431/Z (CLKBUF_X3)                                    0.05       2.07 r
+  U17546/ZN (AND2_X1)                                     0.04       2.10 r
+  ROW[0].COL[0].c_val_reg_reg[21]/D (DFFR_X1)             0.01       2.11 r
+  data arrival time                                                  2.11
+
+  clock clk (rise edge)                                   2.25       2.25
+  clock network delay (ideal)                             0.00       2.25
+  clock uncertainty                                      -0.11       2.14
+  ROW[0].COL[0].c_val_reg_reg[21]/CK (DFFR_X1)            0.00       2.14 r
+  library setup time                                     -0.02       2.11
+  data required time                                                 2.11
+  --------------------------------------------------------------------------
+  data required time                                                 2.11
+  data arrival time                                                 -2.11
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: bias_bus[0]
+              (input port clocked by clk)
+  Endpoint: ROW[0].COL[0].c_val_reg_reg[20]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  tiny_nn_layer      5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.07       0.07 f
+  bias_bus[0] (in)                                        0.00       0.07 f
+  U1_031/CO (FA_X1)                                       0.08       0.15 f
+  U1_1700/CO (FA_X1)                                      0.06       0.21 f
+  U1_2700/CO (FA_X1)                                      0.06       0.27 f
+  U1_3215/CO (FA_X1)                                      0.06       0.33 f
+  U1_4127/CO (FA_X1)                                      0.06       0.39 f
+  U1_5127/CO (FA_X1)                                      0.06       0.45 f
+  U1_6127/CO (FA_X1)                                      0.06       0.51 f
+  U1_7127/CO (FA_X1)                                      0.06       0.57 f
+  U1_8127/CO (FA_X1)                                      0.06       0.63 f
+  U1_9127/CO (FA_X1)                                      0.06       0.69 f
+  U1_10127/CO (FA_X1)                                     0.06       0.75 f
+  U1_11166/CO (FA_X1)                                     0.06       0.81 f
+  U1_12142/CO (FA_X1)                                     0.06       0.87 f
+  U1_13130/CO (FA_X1)                                     0.06       0.93 f
+  U1_14127/CO (FA_X1)                                     0.06       0.99 f
+  U1_15127/CO (FA_X1)                                     0.06       1.05 f
+  U1_16127/CO (FA_X1)                                     0.06       1.11 f
+  U1_17127/CO (FA_X1)                                     0.06       1.17 f
+  U1_18127/CO (FA_X1)                                     0.06       1.23 f
+  U1_19127/CO (FA_X1)                                     0.06       1.29 f
+  U1_20127/CO (FA_X1)                                     0.06       1.35 f
+  U1_21166/CO (FA_X1)                                     0.06       1.41 f
+  U1_22142/CO (FA_X1)                                     0.06       1.47 f
+  U1_23130/CO (FA_X1)                                     0.06       1.53 f
+  U1_24127/CO (FA_X1)                                     0.06       1.59 f
+  U1_25127/CO (FA_X1)                                     0.06       1.65 f
+  U1_26127/CO (FA_X1)                                     0.06       1.71 f
+  U1_27127/CO (FA_X1)                                     0.06       1.76 f
+  U1_28127/CO (FA_X1)                                     0.06       1.82 f
+  U1_29127/CO (FA_X1)                                     0.06       1.88 f
+  U1_30127/CO (FA_X1)                                     0.06       1.94 f
+  U2162/Z (XOR2_X1)                                       0.05       1.99 f
+  U18285/ZN (INV_X1)                                      0.03       2.02 r
+  U11431/Z (CLKBUF_X3)                                    0.05       2.07 r
+  U17545/ZN (AND2_X1)                                     0.04       2.10 r
+  ROW[0].COL[0].c_val_reg_reg[20]/D (DFFR_X1)             0.01       2.11 r
+  data arrival time                                                  2.11
+
+  clock clk (rise edge)                                   2.25       2.25
+  clock network delay (ideal)                             0.00       2.25
+  clock uncertainty                                      -0.11       2.14
+  ROW[0].COL[0].c_val_reg_reg[20]/CK (DFFR_X1)            0.00       2.14 r
+  library setup time                                     -0.02       2.11
+  data required time                                                 2.11
+  --------------------------------------------------------------------------
+  data required time                                                 2.11
+  data arrival time                                                 -2.11
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: bias_bus[0]
+              (input port clocked by clk)
+  Endpoint: ROW[0].COL[0].c_val_reg_reg[19]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  tiny_nn_layer      5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.07       0.07 f
+  bias_bus[0] (in)                                        0.00       0.07 f
+  U1_031/CO (FA_X1)                                       0.08       0.15 f
+  U1_1700/CO (FA_X1)                                      0.06       0.21 f
+  U1_2700/CO (FA_X1)                                      0.06       0.27 f
+  U1_3215/CO (FA_X1)                                      0.06       0.33 f
+  U1_4127/CO (FA_X1)                                      0.06       0.39 f
+  U1_5127/CO (FA_X1)                                      0.06       0.45 f
+  U1_6127/CO (FA_X1)                                      0.06       0.51 f
+  U1_7127/CO (FA_X1)                                      0.06       0.57 f
+  U1_8127/CO (FA_X1)                                      0.06       0.63 f
+  U1_9127/CO (FA_X1)                                      0.06       0.69 f
+  U1_10127/CO (FA_X1)                                     0.06       0.75 f
+  U1_11166/CO (FA_X1)                                     0.06       0.81 f
+  U1_12142/CO (FA_X1)                                     0.06       0.87 f
+  U1_13130/CO (FA_X1)                                     0.06       0.93 f
+  U1_14127/CO (FA_X1)                                     0.06       0.99 f
+  U1_15127/CO (FA_X1)                                     0.06       1.05 f
+  U1_16127/CO (FA_X1)                                     0.06       1.11 f
+  U1_17127/CO (FA_X1)                                     0.06       1.17 f
+  U1_18127/CO (FA_X1)                                     0.06       1.23 f
+  U1_19127/CO (FA_X1)                                     0.06       1.29 f
+  U1_20127/CO (FA_X1)                                     0.06       1.35 f
+  U1_21166/CO (FA_X1)                                     0.06       1.41 f
+  U1_22142/CO (FA_X1)                                     0.06       1.47 f
+  U1_23130/CO (FA_X1)                                     0.06       1.53 f
+  U1_24127/CO (FA_X1)                                     0.06       1.59 f
+  U1_25127/CO (FA_X1)                                     0.06       1.65 f
+  U1_26127/CO (FA_X1)                                     0.06       1.71 f
+  U1_27127/CO (FA_X1)                                     0.06       1.76 f
+  U1_28127/CO (FA_X1)                                     0.06       1.82 f
+  U1_29127/CO (FA_X1)                                     0.06       1.88 f
+  U1_30127/CO (FA_X1)                                     0.06       1.94 f
+  U2162/Z (XOR2_X1)                                       0.05       1.99 f
+  U18285/ZN (INV_X1)                                      0.03       2.02 r
+  U11431/Z (CLKBUF_X3)                                    0.05       2.07 r
+  U17544/ZN (AND2_X1)                                     0.04       2.10 r
+  ROW[0].COL[0].c_val_reg_reg[19]/D (DFFR_X1)             0.01       2.11 r
+  data arrival time                                                  2.11
+
+  clock clk (rise edge)                                   2.25       2.25
+  clock network delay (ideal)                             0.00       2.25
+  clock uncertainty                                      -0.11       2.14
+  ROW[0].COL[0].c_val_reg_reg[19]/CK (DFFR_X1)            0.00       2.14 r
+  library setup time                                     -0.02       2.11
+  data required time                                                 2.11
+  --------------------------------------------------------------------------
+  data required time                                                 2.11
+  data arrival time                                                 -2.11
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: bias_bus[0]
+              (input port clocked by clk)
+  Endpoint: ROW[0].COL[0].c_val_reg_reg[18]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  tiny_nn_layer      5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.07       0.07 f
+  bias_bus[0] (in)                                        0.00       0.07 f
+  U1_031/CO (FA_X1)                                       0.08       0.15 f
+  U1_1700/CO (FA_X1)                                      0.06       0.21 f
+  U1_2700/CO (FA_X1)                                      0.06       0.27 f
+  U1_3215/CO (FA_X1)                                      0.06       0.33 f
+  U1_4127/CO (FA_X1)                                      0.06       0.39 f
+  U1_5127/CO (FA_X1)                                      0.06       0.45 f
+  U1_6127/CO (FA_X1)                                      0.06       0.51 f
+  U1_7127/CO (FA_X1)                                      0.06       0.57 f
+  U1_8127/CO (FA_X1)                                      0.06       0.63 f
+  U1_9127/CO (FA_X1)                                      0.06       0.69 f
+  U1_10127/CO (FA_X1)                                     0.06       0.75 f
+  U1_11166/CO (FA_X1)                                     0.06       0.81 f
+  U1_12142/CO (FA_X1)                                     0.06       0.87 f
+  U1_13130/CO (FA_X1)                                     0.06       0.93 f
+  U1_14127/CO (FA_X1)                                     0.06       0.99 f
+  U1_15127/CO (FA_X1)                                     0.06       1.05 f
+  U1_16127/CO (FA_X1)                                     0.06       1.11 f
+  U1_17127/CO (FA_X1)                                     0.06       1.17 f
+  U1_18127/CO (FA_X1)                                     0.06       1.23 f
+  U1_19127/CO (FA_X1)                                     0.06       1.29 f
+  U1_20127/CO (FA_X1)                                     0.06       1.35 f
+  U1_21166/CO (FA_X1)                                     0.06       1.41 f
+  U1_22142/CO (FA_X1)                                     0.06       1.47 f
+  U1_23130/CO (FA_X1)                                     0.06       1.53 f
+  U1_24127/CO (FA_X1)                                     0.06       1.59 f
+  U1_25127/CO (FA_X1)                                     0.06       1.65 f
+  U1_26127/CO (FA_X1)                                     0.06       1.71 f
+  U1_27127/CO (FA_X1)                                     0.06       1.76 f
+  U1_28127/CO (FA_X1)                                     0.06       1.82 f
+  U1_29127/CO (FA_X1)                                     0.06       1.88 f
+  U1_30127/CO (FA_X1)                                     0.06       1.94 f
+  U2162/Z (XOR2_X1)                                       0.05       1.99 f
+  U18285/ZN (INV_X1)                                      0.03       2.02 r
+  U11431/Z (CLKBUF_X3)                                    0.05       2.07 r
+  U17543/ZN (AND2_X1)                                     0.04       2.10 r
+  ROW[0].COL[0].c_val_reg_reg[18]/D (DFFR_X1)             0.01       2.11 r
+  data arrival time                                                  2.11
+
+  clock clk (rise edge)                                   2.25       2.25
+  clock network delay (ideal)                             0.00       2.25
+  clock uncertainty                                      -0.11       2.14
+  ROW[0].COL[0].c_val_reg_reg[18]/CK (DFFR_X1)            0.00       2.14 r
+  library setup time                                     -0.02       2.11
+  data required time                                                 2.11
+  --------------------------------------------------------------------------
+  data required time                                                 2.11
+  data arrival time                                                 -2.11
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: bias_bus[0]
+              (input port clocked by clk)
+  Endpoint: ROW[0].COL[0].c_val_reg_reg[11]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  tiny_nn_layer      5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.07       0.07 f
+  bias_bus[0] (in)                                        0.00       0.07 f
+  U1_031/CO (FA_X1)                                       0.08       0.15 f
+  U1_1700/CO (FA_X1)                                      0.06       0.21 f
+  U1_2700/CO (FA_X1)                                      0.06       0.27 f
+  U1_3215/CO (FA_X1)                                      0.06       0.33 f
+  U1_4127/CO (FA_X1)                                      0.06       0.39 f
+  U1_5127/CO (FA_X1)                                      0.06       0.45 f
+  U1_6127/CO (FA_X1)                                      0.06       0.51 f
+  U1_7127/CO (FA_X1)                                      0.06       0.57 f
+  U1_8127/CO (FA_X1)                                      0.06       0.63 f
+  U1_9127/CO (FA_X1)                                      0.06       0.69 f
+  U1_10127/CO (FA_X1)                                     0.06       0.75 f
+  U1_11166/CO (FA_X1)                                     0.06       0.81 f
+  U1_12142/CO (FA_X1)                                     0.06       0.87 f
+  U1_13130/CO (FA_X1)                                     0.06       0.93 f
+  U1_14127/CO (FA_X1)                                     0.06       0.99 f
+  U1_15127/CO (FA_X1)                                     0.06       1.05 f
+  U1_16127/CO (FA_X1)                                     0.06       1.11 f
+  U1_17127/CO (FA_X1)                                     0.06       1.17 f
+  U1_18127/CO (FA_X1)                                     0.06       1.23 f
+  U1_19127/CO (FA_X1)                                     0.06       1.29 f
+  U1_20127/CO (FA_X1)                                     0.06       1.35 f
+  U1_21166/CO (FA_X1)                                     0.06       1.41 f
+  U1_22142/CO (FA_X1)                                     0.06       1.47 f
+  U1_23130/CO (FA_X1)                                     0.06       1.53 f
+  U1_24127/CO (FA_X1)                                     0.06       1.59 f
+  U1_25127/CO (FA_X1)                                     0.06       1.65 f
+  U1_26127/CO (FA_X1)                                     0.06       1.71 f
+  U1_27127/CO (FA_X1)                                     0.06       1.76 f
+  U1_28127/CO (FA_X1)                                     0.06       1.82 f
+  U1_29127/CO (FA_X1)                                     0.06       1.88 f
+  U1_30127/CO (FA_X1)                                     0.06       1.94 f
+  U2162/Z (XOR2_X1)                                       0.05       1.99 f
+  U18285/ZN (INV_X1)                                      0.03       2.02 r
+  U11431/Z (CLKBUF_X3)                                    0.05       2.07 r
+  U17164/ZN (AND2_X1)                                     0.04       2.10 r
+  ROW[0].COL[0].c_val_reg_reg[11]/D (DFFR_X1)             0.01       2.11 r
+  data arrival time                                                  2.11
+
+  clock clk (rise edge)                                   2.25       2.25
+  clock network delay (ideal)                             0.00       2.25
+  clock uncertainty                                      -0.11       2.14
+  ROW[0].COL[0].c_val_reg_reg[11]/CK (DFFR_X1)            0.00       2.14 r
+  library setup time                                     -0.02       2.11
+  data required time                                                 2.11
+  --------------------------------------------------------------------------
+  data required time                                                 2.11
+  data arrival time                                                 -2.11
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: bias_bus[0]
+              (input port clocked by clk)
+  Endpoint: ROW[0].COL[0].c_val_reg_reg[8]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  tiny_nn_layer      5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.07       0.07 f
+  bias_bus[0] (in)                                        0.00       0.07 f
+  U1_031/CO (FA_X1)                                       0.08       0.15 f
+  U1_1700/CO (FA_X1)                                      0.06       0.21 f
+  U1_2700/CO (FA_X1)                                      0.06       0.27 f
+  U1_3215/CO (FA_X1)                                      0.06       0.33 f
+  U1_4127/CO (FA_X1)                                      0.06       0.39 f
+  U1_5127/CO (FA_X1)                                      0.06       0.45 f
+  U1_6127/CO (FA_X1)                                      0.06       0.51 f
+  U1_7127/CO (FA_X1)                                      0.06       0.57 f
+  U1_8127/CO (FA_X1)                                      0.06       0.63 f
+  U1_9127/CO (FA_X1)                                      0.06       0.69 f
+  U1_10127/CO (FA_X1)                                     0.06       0.75 f
+  U1_11166/CO (FA_X1)                                     0.06       0.81 f
+  U1_12142/CO (FA_X1)                                     0.06       0.87 f
+  U1_13130/CO (FA_X1)                                     0.06       0.93 f
+  U1_14127/CO (FA_X1)                                     0.06       0.99 f
+  U1_15127/CO (FA_X1)                                     0.06       1.05 f
+  U1_16127/CO (FA_X1)                                     0.06       1.11 f
+  U1_17127/CO (FA_X1)                                     0.06       1.17 f
+  U1_18127/CO (FA_X1)                                     0.06       1.23 f
+  U1_19127/CO (FA_X1)                                     0.06       1.29 f
+  U1_20127/CO (FA_X1)                                     0.06       1.35 f
+  U1_21166/CO (FA_X1)                                     0.06       1.41 f
+  U1_22142/CO (FA_X1)                                     0.06       1.47 f
+  U1_23130/CO (FA_X1)                                     0.06       1.53 f
+  U1_24127/CO (FA_X1)                                     0.06       1.59 f
+  U1_25127/CO (FA_X1)                                     0.06       1.65 f
+  U1_26127/CO (FA_X1)                                     0.06       1.71 f
+  U1_27127/CO (FA_X1)                                     0.06       1.76 f
+  U1_28127/CO (FA_X1)                                     0.06       1.82 f
+  U1_29127/CO (FA_X1)                                     0.06       1.88 f
+  U1_30127/CO (FA_X1)                                     0.06       1.94 f
+  U2162/Z (XOR2_X1)                                       0.05       1.99 f
+  U18285/ZN (INV_X1)                                      0.03       2.02 r
+  U11431/Z (CLKBUF_X3)                                    0.05       2.07 r
+  U17161/ZN (AND2_X1)                                     0.04       2.10 r
+  ROW[0].COL[0].c_val_reg_reg[8]/D (DFFR_X1)              0.01       2.11 r
+  data arrival time                                                  2.11
+
+  clock clk (rise edge)                                   2.25       2.25
+  clock network delay (ideal)                             0.00       2.25
+  clock uncertainty                                      -0.11       2.14
+  ROW[0].COL[0].c_val_reg_reg[8]/CK (DFFR_X1)             0.00       2.14 r
+  library setup time                                     -0.02       2.11
+  data required time                                                 2.11
+  --------------------------------------------------------------------------
+  data required time                                                 2.11
+  data arrival time                                                 -2.11
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: bias_bus[0]
+              (input port clocked by clk)
+  Endpoint: ROW[0].COL[0].c_val_reg_reg[3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  tiny_nn_layer      5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.07       0.07 f
+  bias_bus[0] (in)                                        0.00       0.07 f
+  U1_031/CO (FA_X1)                                       0.08       0.15 f
+  U1_1700/CO (FA_X1)                                      0.06       0.21 f
+  U1_2700/CO (FA_X1)                                      0.06       0.27 f
+  U1_3215/CO (FA_X1)                                      0.06       0.33 f
+  U1_4127/CO (FA_X1)                                      0.06       0.39 f
+  U1_5127/CO (FA_X1)                                      0.06       0.45 f
+  U1_6127/CO (FA_X1)                                      0.06       0.51 f
+  U1_7127/CO (FA_X1)                                      0.06       0.57 f
+  U1_8127/CO (FA_X1)                                      0.06       0.63 f
+  U1_9127/CO (FA_X1)                                      0.06       0.69 f
+  U1_10127/CO (FA_X1)                                     0.06       0.75 f
+  U1_11166/CO (FA_X1)                                     0.06       0.81 f
+  U1_12142/CO (FA_X1)                                     0.06       0.87 f
+  U1_13130/CO (FA_X1)                                     0.06       0.93 f
+  U1_14127/CO (FA_X1)                                     0.06       0.99 f
+  U1_15127/CO (FA_X1)                                     0.06       1.05 f
+  U1_16127/CO (FA_X1)                                     0.06       1.11 f
+  U1_17127/CO (FA_X1)                                     0.06       1.17 f
+  U1_18127/CO (FA_X1)                                     0.06       1.23 f
+  U1_19127/CO (FA_X1)                                     0.06       1.29 f
+  U1_20127/CO (FA_X1)                                     0.06       1.35 f
+  U1_21166/CO (FA_X1)                                     0.06       1.41 f
+  U1_22142/CO (FA_X1)                                     0.06       1.47 f
+  U1_23130/CO (FA_X1)                                     0.06       1.53 f
+  U1_24127/CO (FA_X1)                                     0.06       1.59 f
+  U1_25127/CO (FA_X1)                                     0.06       1.65 f
+  U1_26127/CO (FA_X1)                                     0.06       1.71 f
+  U1_27127/CO (FA_X1)                                     0.06       1.76 f
+  U1_28127/CO (FA_X1)                                     0.06       1.82 f
+  U1_29127/CO (FA_X1)                                     0.06       1.88 f
+  U1_30127/CO (FA_X1)                                     0.06       1.94 f
+  U2162/Z (XOR2_X1)                                       0.05       1.99 f
+  U18285/ZN (INV_X1)                                      0.03       2.02 r
+  U11431/Z (CLKBUF_X3)                                    0.05       2.07 r
+  U17156/ZN (AND2_X1)                                     0.04       2.10 r
+  ROW[0].COL[0].c_val_reg_reg[3]/D (DFFR_X1)              0.01       2.11 r
+  data arrival time                                                  2.11
+
+  clock clk (rise edge)                                   2.25       2.25
+  clock network delay (ideal)                             0.00       2.25
+  clock uncertainty                                      -0.11       2.14
+  ROW[0].COL[0].c_val_reg_reg[3]/CK (DFFR_X1)             0.00       2.14 r
+  library setup time                                     -0.02       2.11
+  data required time                                                 2.11
+  --------------------------------------------------------------------------
+  data required time                                                 2.11
+  data arrival time                                                 -2.11
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: bias_bus[0]
+              (input port clocked by clk)
+  Endpoint: ROW[0].COL[0].c_val_reg_reg[25]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  tiny_nn_layer      5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.07       0.07 f
+  bias_bus[0] (in)                                        0.00       0.07 f
+  U1_031/CO (FA_X1)                                       0.08       0.15 f
+  U1_1700/CO (FA_X1)                                      0.06       0.21 f
+  U1_2700/CO (FA_X1)                                      0.06       0.27 f
+  U1_3215/CO (FA_X1)                                      0.06       0.33 f
+  U1_4127/CO (FA_X1)                                      0.06       0.39 f
+  U1_5127/CO (FA_X1)                                      0.06       0.45 f
+  U1_6127/CO (FA_X1)                                      0.06       0.51 f
+  U1_7127/CO (FA_X1)                                      0.06       0.57 f
+  U1_8127/CO (FA_X1)                                      0.06       0.63 f
+  U1_9127/CO (FA_X1)                                      0.06       0.69 f
+  U1_10127/CO (FA_X1)                                     0.06       0.75 f
+  U1_11166/CO (FA_X1)                                     0.06       0.81 f
+  U1_12142/CO (FA_X1)                                     0.06       0.87 f
+  U1_13130/CO (FA_X1)                                     0.06       0.93 f
+  U1_14127/CO (FA_X1)                                     0.06       0.99 f
+  U1_15127/CO (FA_X1)                                     0.06       1.05 f
+  U1_16127/CO (FA_X1)                                     0.06       1.11 f
+  U1_17127/CO (FA_X1)                                     0.06       1.17 f
+  U1_18127/CO (FA_X1)                                     0.06       1.23 f
+  U1_19127/CO (FA_X1)                                     0.06       1.29 f
+  U1_20127/CO (FA_X1)                                     0.06       1.35 f
+  U1_21166/CO (FA_X1)                                     0.06       1.41 f
+  U1_22142/CO (FA_X1)                                     0.06       1.47 f
+  U1_23130/CO (FA_X1)                                     0.06       1.53 f
+  U1_24127/CO (FA_X1)                                     0.06       1.59 f
+  U1_25127/CO (FA_X1)                                     0.06       1.65 f
+  U1_26127/CO (FA_X1)                                     0.06       1.71 f
+  U1_27127/CO (FA_X1)                                     0.06       1.76 f
+  U1_28127/CO (FA_X1)                                     0.06       1.82 f
+  U1_29127/CO (FA_X1)                                     0.06       1.88 f
+  U1_30127/CO (FA_X1)                                     0.06       1.94 f
+  U2162/Z (XOR2_X1)                                       0.05       1.99 f
+  U18285/ZN (INV_X1)                                      0.03       2.02 r
+  U11431/Z (CLKBUF_X3)                                    0.05       2.07 r
+  U11926/ZN (AND2_X1)                                     0.04       2.10 r
+  ROW[0].COL[0].c_val_reg_reg[25]/D (DFFR_X1)             0.01       2.11 r
+  data arrival time                                                  2.11
+
+  clock clk (rise edge)                                   2.25       2.25
+  clock network delay (ideal)                             0.00       2.25
+  clock uncertainty                                      -0.11       2.14
+  ROW[0].COL[0].c_val_reg_reg[25]/CK (DFFR_X1)            0.00       2.14 r
+  library setup time                                     -0.02       2.11
+  data required time                                                 2.11
+  --------------------------------------------------------------------------
+  data required time                                                 2.11
+  data arrival time                                                 -2.11
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

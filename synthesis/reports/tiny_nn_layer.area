@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : tiny_nn_layer
+Version: S-2021.06-SP5-1
+Date   : Thu Dec  4 06:51:10 2025
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: /synopsys/Nangate_FreePDK45/NangateOpenCellLibrary_PDKv1_3_v2010_12/Front_End/Liberty/CCS/NangateOpenCellLibrary.db)
+
+Number of ports:                         2436
+Number of nets:                         38332
+Number of cells:                        30548
+Number of combinational cells:          22580
+Number of sequential cells:              6976
+Number of macros/black boxes:               0
+Number of buf/inv:                       4593
+Number of references:                      22
+
+Combinational area:              42952.616413
+Buf/Inv area:                     2607.332015
+Noncombinational area:           34354.431671
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 77307.048084
+Total area:                 undefined
+1
